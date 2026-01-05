@@ -1,1 +1,82 @@
-!
+# 🧮 Introduction to Algorithmic Complexity
+
+## Tính năng
+
+- **Interactive Skip List Demo**: Thực hiện các thao tác insert, search, delete với visualization trực quan
+- **Performance Benchmarks**: So sánh hiệu năng với test cases đa dạng
+- **Real-time Visualization**: Hiển thị cấu trúc dữ liệu và kết quả ngay lập tức
+- **Complexity Analysis**: Phân tích độ phức tạp thời gian của các thuật toán
+
+## Cấu trúc dự án
+
+```
+src/
+├── app.py                    # Trang chủ chính của ứng dụng
+├── pages/                    # 2 trang demo
+│   ├── 1_skiplists.py       # Demo Skip List (thao tác & visualization)
+│   └── 2_tests.py           # Performance Tests & Benchmarks
+├── skiplists/               # Cài đặt cấu trúc dữ liệu Skip List
+│   └── SkipLists.py
+├── internals/               # Logic xử lý cho các page
+│   ├── base_page.py
+│   └── skiplist_page.py
+├── state/                   # Quản lý session state
+│   └── session.py
+├── tests/                   # Module benchmark và testing
+│   └── skiplist_benchmark.py
+└── visualize/               # Module visualization
+    └── visualize.py
+```
+
+## Công nghệ sử dụng
+
+- **Streamlit** - Framework web app tương tác
+- **Plotly** - Thư viện visualization
+- **Python 3.x** - Ngôn ngữ lập trình chính
+
+## Cài đặt
+
+### Yêu cầu
+
+- Python 3.8 trở lên
+- pip package manager
+
+### Các bước cài đặt
+
+1. **Clone repository**
+   ```bash
+   git clone <repository-url>
+   cd "Introduction to Algorithmic Complexity/IAC"
+   ```
+
+2. **Cài đặt dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+## Chạy ứng dụng
+
+### Từ thư mục gốc (IAC)
+```bash
+streamlit run src/app.py
+```
+
+### Hoặc từ thư mục src
+```bash
+cd src
+streamlit run app.py
+```
+
+Ứng dụng sẽ tự động mở trên browser tại `http://localhost:8501`
+
+## Hướng dẫn sử dụng
+
+1. **Trang chủ**: Đọc giới thiệu và hướng dẫn cơ bản
+2. **Skip Lists**: Thử nghiệm các thao tác trên Skip List
+   - Insert nodes với giá trị tùy chỉnh
+   - Search và visualize quá trình tìm kiếm
+   - Delete nodes và quan sát cấu trúc thay đổi
+3. **Tests**: Chạy performance benchmarks
+   - Single test với kích thước cụ thể
+   - Multiple tests để so sánh hiệu năng
+   - Xem biểu đồ phân tích chi tiết
